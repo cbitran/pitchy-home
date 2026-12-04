@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pitchy — home</title><meta name="viewport" content="width=device-width,initial-scale=1">
+
+</head>
+<body>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<style>
+
+body{margin:0;background:#05070D;color:#0E1117;font-family:'Bricolage Grotesque',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:inherit}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.wrap{max-width:1296px;margin:0 auto;padding:0 clamp(20px,4vw,56px);position:relative}
+.hd{font-weight:200;letter-spacing:-.035em;line-height:1.06;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border-radius:999px;background:#0E1117;color:#fff;font-weight:500;font-size:15px;text-decoration:none;transition:transform .3s cubic-bezier(.2,.7,.2,1),background .3s}
+.btn:hover{transform:translateY(-2px);background:#262C3A}
+.btn-w{background:#fff;color:#0E1117}
+.btn-w:hover{background:#ECECE8}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 12px;border-radius:4px;background:#fff;color:#0E1117;font-weight:500;font-size:14px;text-decoration:none}
+.tile{background:rgba(255,255,255,.16);border:0;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff}
+.img{position:relative;overflow:clip;background:#D9D9D4}
+.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gtxt{color:#fff}
+.fi{animation:fi .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.nv{background:rgba(5,7,13,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1);color:#fff}
+.row2{position:relative;display:flex;flex-wrap:wrap;gap:10px 32px;align-items:baseline;padding:64px 0;border-top:1px solid rgba(14,17,23,.16)}
+.wm{font-weight:500;letter-spacing:-.05em;line-height:.8;color:rgba(255,255,255,.1);white-space:nowrap;margin:0}
+@keyframes fi{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none} }
+@supports (animation-timeline: view()){
+  @keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none} }
+  @keyframes zm{from{transform:scale(1.14) translateY(-3%)}to{transform:scale(1.14) translateY(3%)} }
+  @keyframes pxy{from{transform:translateY(calc(var(--s,30px) * -1))}to{transform:translateY(var(--s,30px))} }
+  @keyframes hp{from{transform:translateY(0)}to{transform:translateY(var(--s,80px))} }
+  @keyframes hf{from{opacity:1}to{opacity:0} }
+  @keyframes act{from{opacity:.22}to{opacity:1} }
+  @keyframes wmk{from{transform:translateY(70px)}to{transform:translateY(0)} }
+  .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  .zoom{animation:zm linear both;animation-timeline:view()}
+  .px{animation:pxy linear both;animation-timeline:view()}
+  .hp{animation:hp linear both;animation-timeline:scroll(root);animation-range:0 900px}
+  .dim{animation:act linear both;animation-timeline:view();animation-range:entry 20% cover 40%}
+  @keyframes win{from{clip-path:inset(72% 30% 0 0)}to{clip-path:inset(0 0 72% 30%)} }
+  @keyframes gzin{from{clip-path:inset(30% 36% 30% 36%);opacity:.12}to{clip-path:inset(0 0 0 0);opacity:1} }
+  @keyframes gsc{from{transform:scale(1.35)}to{transform:scale(1)} }
+  @keyframes gtx{from{color:#0E1117}to{color:#fff} }
+  @keyframes stp{from{opacity:.04;transform:translateY(26px)}to{opacity:1;transform:none} }
+  @keyframes opn{from{clip-path:inset(44% 0 44% 0)}to{clip-path:inset(0 0 0 0)} }
+  .ck{view-timeline:--ck block}
+  .dk{view-timeline:--dk block}
+  .winc{animation:win linear both;animation-timeline:--ck;animation-range:cover 8% cover 70%}
+  .stpc{animation:stp linear both;animation-timeline:--ck;animation-range:cover var(--a) cover var(--b)}
+  .stpd{animation:stp linear both;animation-timeline:--dk;animation-range:cover var(--a) cover var(--b)}
+  .open2{animation:opn linear both;animation-timeline:--dk;animation-range:cover 4% cover 40%}
+  .gimg{animation:gzin linear both;animation-timeline:view();animation-range:cover 0% cover 42%}
+  .gz{animation:gsc linear both;animation-timeline:view();animation-range:cover 0% cover 52%}
+  .gtxt{animation:gtx linear both;animation-timeline:view();animation-range:cover 18% cover 38%}
+  .open{animation:opn linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+  .wmk{animation:wmk linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+@keyframes swt0{0.000%{clip-path:inset(0 100% 0 0)}3.704%{clip-path:inset(0 0 0 0)}29.630%{clip-path:inset(0 0 0 0)}33.333%{clip-path:inset(0 100% 0 0)}100.000%{clip-path:inset(0 100% 0 0)} }
+@keyframes swc0{0.000%{left:0%;opacity:1}3.704%{left:100%}29.630%{left:100%}33.333%{left:0%;opacity:1}33.704%{opacity:0}100.000%{left:0%;opacity:0} }
+.sw0 .st{animation:swt0 13.5s linear infinite}
+.sw0 .cur{animation:swc0 13.5s linear infinite}
+@keyframes swt1{0.000%{clip-path:inset(0 100% 0 0)}33.333%{clip-path:inset(0 100% 0 0)}37.037%{clip-path:inset(0 0 0 0)}51.852%{clip-path:inset(0 0 0 0)}55.556%{clip-path:inset(0 100% 0 0)}100.000%{clip-path:inset(0 100% 0 0)} }
+@keyframes swc1{0.000%{left:0%;opacity:0}33.259%{left:0%;opacity:0}33.333%{left:0%;opacity:1}37.037%{left:100%}51.852%{left:100%}55.556%{left:0%;opacity:1}55.926%{opacity:0}100.000%{left:0%;opacity:0} }
+.sw1 .st{animation:swt1 13.5s linear infinite}
+.sw1 .cur{animation:swc1 13.5s linear infinite}
+@keyframes swt2{0.000%{clip-path:inset(0 100% 0 0)}55.556%{clip-path:inset(0 100% 0 0)}59.259%{clip-path:inset(0 0 0 0)}74.074%{clip-path:inset(0 0 0 0)}77.778%{clip-path:inset(0 100% 0 0)}100.000%{clip-path:inset(0 100% 0 0)} }
+@keyframes swc2{0.000%{left:0%;opacity:0}55.481%{left:0%;opacity:0}55.556%{left:0%;opacity:1}59.259%{left:100%}74.074%{left:100%}77.778%{left:0%;opacity:1}78.148%{opacity:0}100.000%{left:0%;opacity:0} }
+.sw2 .st{animation:swt2 13.5s linear infinite}
+.sw2 .cur{animation:swc2 13.5s linear infinite}
+@keyframes swt3{0.000%{clip-path:inset(0 100% 0 0)}77.778%{clip-path:inset(0 100% 0 0)}81.481%{clip-path:inset(0 0 0 0)}96.296%{clip-path:inset(0 0 0 0)}100.000%{clip-path:inset(0 100% 0 0)} }
+@keyframes swc3{0.000%{left:0%;opacity:0}77.704%{left:0%;opacity:0}77.778%{left:0%;opacity:1}81.481%{left:100%}96.296%{left:100%}100.000%{left:0%;opacity:1} }
+.sw3 .st{animation:swt3 13.5s linear infinite}
+.sw3 .cur{animation:swc3 13.5s linear infinite}
+@property --n{syntax:'<integer>';inherits:false;initial-value:200}
+@property --i{syntax:'<integer>';inherits:false;initial-value:99}
+@property --d{syntax:'<integer>';inherits:false;initial-value:93}
+@keyframes cn{from{--n:0}to{--n:200} }
+@keyframes ci{from{--i:0;--d:0}to{--i:99;--d:93} }
+.cn{display:inline-block;font-variant-numeric:tabular-nums;counter-reset:n var(--n);animation:cn 2.4s cubic-bezier(.2,.7,.2,1) .5s both}
+.cn::before{content:counter(n)}
+.ci{display:inline-block;font-variant-numeric:tabular-nums;counter-reset:i var(--i) d var(--d);animation:ci 2.8s cubic-bezier(.2,.7,.2,1) .5s both}
+.ci::before{content:counter(i) "," counter(d,decimal-leading-zero) "%"}
+
+@keyframes wr{from{clip-path:inset(0 100% 0 0);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1} }
+@keyframes bxin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none} }
+@keyframes lnd{from{stroke-dashoffset:1}to{stroke-dashoffset:0} }
+@keyframes dtp{0%{transform:scale(0);opacity:0}70%{transform:scale(1.5);opacity:1}100%{transform:scale(1);opacity:1} }
+@keyframes vlin{from{opacity:0}to{opacity:1} }
+@keyframes hup{from{opacity:0;transform:translateY(14px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)} }
+@keyframes hbin{0%{opacity:0;transform:translateY(18px) scale(.94);filter:blur(14px)}100%{opacity:1;transform:none;filter:blur(0)} }
+@keyframes shs{from{left:-60%}to{left:130%} }
+@keyframes ringp{0%{transform:scale(1);opacity:.75}100%{transform:scale(3.4);opacity:0} }
+.vl{animation:vlin 1.1s ease 5.6s both}
+.hl{animation:wr 1.2s cubic-bezier(.2,.7,.2,1) 5.9s both}
+.hs{animation:wr 1s cubic-bezier(.2,.7,.2,1) 6.6s both}
+.hb{animation:hbin 1.1s cubic-bezier(.16,1,.3,1) 7.4s both}
+.hb .ic{animation:hup .9s cubic-bezier(.16,1,.3,1) 7.65s both}
+.hb .ht{animation:hup .9s cubic-bezier(.16,1,.3,1) 7.8s both}
+.hb .hx{animation:hup .9s cubic-bezier(.16,1,.3,1) 7.95s both}
+.hb .sh{animation:shs 1.6s cubic-bezier(.4,0,.2,1) 8.4s both}
+.ln{stroke-dasharray:1;stroke-dashoffset:0;animation:lnd 1.3s cubic-bezier(.45,.05,.15,1) 8.3s both}
+.dt{transform-box:fill-box;transform-origin:center;animation:dtp .7s cubic-bezier(.2,.7,.2,1) 9.5s both}
+.rg{transform-box:fill-box;transform-origin:center;opacity:0;animation:ringp 2.6s ease-out 10.0s infinite}
+html{scroll-behavior:smooth}
+.nvb{background:rgba(5,7,13,.34);backdrop-filter:blur(18px) saturate(1.1);-webkit-backdrop-filter:blur(18px) saturate(1.1);border-bottom:1px solid rgba(255,255,255,.06);color:#fff}
+.nl{font-weight:500;font-size:15px;text-decoration:none;color:#fff;opacity:.92;display:inline-flex;align-items:center;gap:6px;height:64px;transition:opacity .25s}
+.nl:hover{opacity:1}
+.mi .pn{position:absolute;left:0;right:0;top:64px;background:rgba(8,12,26,.82);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s linear .25s}
+.mi:hover .pn,.mi:focus-within .pn{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .25s ease,visibility 0s}
+.mc{position:relative;display:block;overflow:clip;height:230px;background:#1a1d24;color:#fff;text-decoration:none}
+.mc img,.mc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.mc:hover img,.mc:hover video{transform:scale(1.06)}
+.mc i{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.1),rgba(5,7,13,.78))}
+.mt{position:absolute;left:14px;right:14px;bottom:14px}
+.mc b{display:block;font-weight:300;font-size:20px;letter-spacing:-.02em;line-height:1.1;margin-bottom:5px}
+.mc span{display:block;font-size:13px;line-height:1.3;color:#DADFEA}
+.tg{flex:0 0 auto;align-self:center;font-size:13px;line-height:1;padding:7px 10px;border:1px solid rgba(14,17,23,.22);color:#0E1117}
+.pl{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding-bottom:3px;font-size:15px;font-weight:500;color:#0E1117;text-decoration:none;border-bottom:1px solid rgba(14,17,23,.3);transition:border-color .25s,gap .25s}
+.pl:hover{border-color:#0E1117;gap:10px}
+.ft a{color:#9AA3B8;text-decoration:none;display:block;margin-top:8px}
+.ft a:hover{color:#fff}
+.ft h4{margin:0;font-size:13px;font-weight:500;color:#fff}
+.evc{background:rgba(255,255,255,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:#0E1117}
+.swap{display:inline-grid;vertical-align:baseline}
+.sw{grid-area:1/1;position:relative;justify-self:start;white-space:nowrap}
+.st{display:block;font-weight:500;color:#3D5BFF;clip-path:inset(0 100% 0 0)}
+.sw0 .st{clip-path:inset(0 0 0 0)}
+.cur{position:absolute;top:.8em;left:0;opacity:0;pointer-events:none;display:flex;align-items:flex-start;z-index:5}
+.cur b{background:#3D5BFF;color:#fff;font:600 13px/1 'Bricolage Grotesque',sans-serif;letter-spacing:0;padding:5px 9px;border-radius:4px;margin:16px 0 0 -2px}
+.swap:hover .st,.swap:hover .cur{animation-play-state:paused}
+.mnc{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+.hbg,.mpanel{display:none}
+@media (max-width:900px){
+  .nvb .mi,.nvb .nl{display:none !important}
+  .nvb .btn{display:none !important}
+  .mpanel .btn{display:inline-flex !important;color:#0E1117 !important}
+  .hbg{display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;padding:0 10px;cursor:pointer}
+  .hbg i{display:block;height:1.5px;background:#fff;transition:transform .3s,opacity .3s}
+  .mnc:checked ~ nav .hbg i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .mnc:checked ~ nav .hbg i:nth-child(2){opacity:0}
+  .mnc:checked ~ nav .hbg i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .mpanel{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:64px;max-height:calc(100vh - 64px);overflow:auto;padding:8px 20px 28px;background:rgba(5,7,13,.94);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
+  .mnc:checked ~ .mpanel{opacity:1;visibility:visible;transform:none;transition:opacity .3s ease,transform .3s ease,visibility 0s}
+  .mpanel a{color:#fff;text-decoration:none}
+  .mph{font-size:13px;color:#9AA3B8;padding:18px 0 4px}
+  .mpg a{display:block;padding:12px 0;font-size:20px;font-weight:300;border-bottom:1px solid rgba(255,255,255,.1)}
+  .mpt{display:block;padding:16px 0;font-size:24px;font-weight:200;letter-spacing:-.02em;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nvb .wrap>div{gap:12px !important}
+  .mi .pn{max-height:calc(100vh - 64px);overflow:auto}
+  .mi .pn .wrap>div{grid-template-columns:repeat(2,1fr) !important}
+  .mc{height:150px}
+  .mc b{font-size:17px}
+  #topo{height:auto !important;display:flex;flex-direction:column;background:#05070D !important;padding-bottom:28px}
+  #topo .hp,#topo .fo,#topo .hw{display:contents !important;animation:none !important}
+  #topo .hw{display:block !important;position:static !important;order:1;padding:96px 20px 28px;max-width:none !important}
+  #topo h1{font-size:clamp(20px,6.1vw,30px) !important}
+  #topo .hl{animation-delay:.2s}
+  #topo .hs{animation-delay:.7s;max-width:none !important;margin-top:14px !important}
+  #topo video{position:relative !important;order:2;width:100% !important;height:auto !important;aspect-ratio:16/10;inset:auto !important}
+  #topo .vl,#topo svg{display:none !important}
+  #topo .hb{position:static !important;order:3;width:auto !important;margin:-34px 20px 0;z-index:2;animation-delay:.6s}
+  #topo .hb .ic{animation-delay:.9s}#topo .hb .ht{animation-delay:1s}#topo .hb .hx{animation-delay:1.1s}#topo .hb .sh{animation-delay:1.5s}
+  .stpc,.stpd{animation-timeline:view() !important;animation-range:entry 5% cover 30% !important}
+  #como-funciona{padding:72px 0 80px !important}
+  #como-funciona div[style*="height:920px"]{height:420px !important}
+  #como-funciona .winc{animation:win linear both !important;animation-timeline:view() !important;animation-range:entry 10% cover 40% !important}
+  #dia .open2{animation:opn linear both !important;animation-timeline:view() !important;animation-range:entry 10% cover 40% !important}
+  #como-funciona h2{margin-top:0}
+  #como-funciona div[style*="margin-top:80px"]{margin-top:28px !important}
+  .row2{padding:28px 0}
+  #dia{padding:72px 0 72px !important}
+  #dia .dk{margin-top:36px !important;gap:32px !important}
+  #dia .open2{height:340px !important}
+  #ia,#acao{padding-top:72px !important;padding-bottom:72px !important}
+  #contato{padding-top:72px !important}
+  #prova{padding-bottom:72px !important}
+  .open{height:auto !important;min-height:0;display:flex;flex-direction:column;gap:16px;padding:28px 20px 20px;animation-timeline:view() !important;animation-range:entry 0% cover 35% !important;margin-top:40px !important}
+  .open>div:nth-child(n+3),.open>a{position:relative !important;left:auto !important;right:auto !important;top:auto !important;bottom:auto !important;max-width:none !important}
+  .open>.evc{width:auto !important;margin-top:150px}
+  .open>a.chip{align-self:flex-start}
+}
+@media (prefers-reduced-motion: reduce){ *{animation:none !important;transition:none !important} }
+
+</style>
+
+<div style="width:100%;overflow-x:clip;position:relative;background:#05070D">
+
+<header style="position:sticky;top:0;z-index:60;margin-bottom:-64px"><input type="checkbox" id="mn" class="mnc" aria-hidden="true" tabindex="-1">
+  <nav class="nvb" aria-label="Principal">
+    <div class="wrap" style="position:static;display:flex;align-items:center;justify-content:space-between;height:64px">
+      <a href="#topo" aria-label="Pitchy" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#fff"><svg width="18" height="20" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#3D5BFF"></path></svg><span style="font-weight:600;font-size:20px;letter-spacing:-.03em">pitchy</span></a>
+      <div style="display:flex;align-items:center;gap:30px">
+        <div class="mi" style="display:flex;align-items:center">
+          <a class="nl" href="#como-funciona" aria-haspopup="true">Produto <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="#fff" stroke-width="1.4"></path></svg></a>
+          <div class="pn" aria-label="Produto"><div class="wrap" style="padding-top:22px;padding-bottom:26px"><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px"><a class="mc" href="#como-funciona"><img src="archive.webp" alt="" aria-hidden="true"><i></i><div class="mt"><b>Ontologias</b><span>Estrutura comum para o conhecimento</span></div></a><a class="mc" href="#como-funciona"><img src="contrato.webp" alt="" aria-hidden="true"><i></i><div class="mt"><b>Playbooks</b><span>O critério vira verificação executável</span></div></a><a class="mc" href="#como-funciona"><img src="planta.webp" alt="" aria-hidden="true"><i></i><div class="mt"><b>Agents e Automações</b><span>Leem, decidem e agem</span></div></a><a class="mc" href="#dia"><img src="suporte.webp" alt="" aria-hidden="true"><i></i><div class="mt"><b>Support e Insights</b><span>A operação mostra o que falta</span></div></a><a class="mc" href="https://pitchy.me/em-acao/"><video src="boeing.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" poster="hero.webp" aria-hidden="true"></video><i></i><div class="mt"><b>Pitchy em ação ↗</b><span>Veja rodando</span></div></a></div></div></div>
+        </div>
+        <a class="nl" href="#como-funciona">Como funciona</a>
+        <a class="nl" href="#prova">A prova</a>
+        <a class="nl" href="#acao">Em ação</a>
+        <a class="nl" href="https://pitchy.me/" style="opacity:.8">Entrar</a>
+        <a class="btn btn-w" href="mailto:contato@pitchy.com.br" style="min-height:38px">Contato</a>
+        <label class="hbg" for="mn" aria-label="Abrir menu"><i></i><i></i><i></i></label>
+      </div>
+    </div>
+  </nav>
+  <div class="mpanel"><div class="mpg"><div class="mph">Produto</div><a href="#como-funciona" onclick="document.getElementById('mn').checked=false">Ontologias</a><a href="#como-funciona" onclick="document.getElementById('mn').checked=false">Playbooks</a><a href="#como-funciona" onclick="document.getElementById('mn').checked=false">Agents e Automações</a><a href="#dia" onclick="document.getElementById('mn').checked=false">Support e Insights</a></div><a class="mpt" href="#como-funciona" onclick="document.getElementById('mn').checked=false">Como funciona</a><a class="mpt" href="#prova" onclick="document.getElementById('mn').checked=false">A prova</a><a class="mpt" href="#acao" onclick="document.getElementById('mn').checked=false">Em ação</a><a class="mpt" href="https://pitchy.me/" onclick="document.getElementById('mn').checked=false">Entrar</a><a class="btn btn-w" href="mailto:contato@pitchy.com.br" style="margin-top:24px;align-self:flex-start">Contato</a></div>
+</header>
+
+
+
+<section id="topo" style="position:relative;overflow:clip;height:clamp(620px,56.25vw,880px);background:#1a1d24;color:#fff;--ex:calc(max(0px,(100% - 1296px)/2) + clamp(20px,4vw,56px))">
+  <div class="hp" style="--s:90px;position:absolute;left:0;top:-4%;width:100%;height:112%">
+    <video data-parts="5" autoplay="" muted="" playsinline="" preload="auto" aria-label="Braços robóticos montando uma pilha de blocos com os elementos de um processo" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+      <div class="fo" style="position:absolute;inset:0">
+  <div class="vl" style="position:absolute;inset:0;background:linear-gradient(100deg,rgba(5,8,20,.66),rgba(5,8,20,.34) 40%,rgba(5,8,20,0) 64%),linear-gradient(180deg,rgba(5,8,20,.32),rgba(5,8,20,0) 48%)"></div>
+    <div class="hb" style="position:absolute;right:var(--ex);top:calc(104px + 3.571%);width:min(380px,calc(100% - 40px))">
+      <div class="hbi" style="position:relative;padding:22px 24px 22px 22px;display:flex;gap:18px;align-items:flex-start;color:#0B1330;border-radius:22px;background:#fff;box-shadow:0 30px 70px -22px rgba(5,10,30,.55),0 2px 10px rgba(5,10,30,.14);overflow:clip">
+        <span class="sh" aria-hidden="true" style="position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(61,91,255,.10),transparent);transform:skewX(-18deg);pointer-events:none"></span>
+        <span class="ic" style="flex:0 0 auto;width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:#F1F2F6;box-shadow:inset 0 0 0 1px rgba(14,17,35,.08)"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><g fill="none" stroke="#0B1330" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><rect x="3.5" y="12" width="21" height="11" rx="2.2"></rect><rect x="6.5" y="7.2" width="4.4" height="4.8" rx="1.3"></rect><rect x="11.8" y="7.2" width="4.4" height="4.8" rx="1.3"></rect><rect x="17.1" y="7.2" width="4.4" height="4.8" rx="1.3"></rect></g></svg></span>
+        <div style="min-width:0"><div class="ht" style="font-size:21px;font-weight:400;letter-spacing:-.03em;line-height:1.1">Blocos <span class="serif" style="font-size:1.08em">reutilizáveis</span></div><div class="hx" style="margin-top:8px;font-size:15.5px;font-weight:300;line-height:1.4;color:#4A5266">Combine, configure e lance novas soluções mais rápido.</div></div>
+      </div>
+    </div>
+    <svg viewBox="0 0 1440 907" aria-hidden="true" style="position:absolute;left:50%;top:0;width:1440px;height:100%;margin-left:-720px;overflow:visible;pointer-events:none;filter:drop-shadow(0 0 3px rgba(5,7,13,.45))">
+      <path class="ln" pathLength="1" d="M932 190 C 890 204 858 322 828 436" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"></path>
+      <circle class="rg" cx="828" cy="440" r="7" fill="none" stroke="#fff" stroke-width="1.2"></circle>
+      <circle class="dt" cx="828" cy="440" r="6.5" fill="#fff"></circle>
+    </svg>
+    </div>
+  </div>
+  <div class="fo" style="position:absolute;inset:0;pointer-events:none">
+  <div class="hw" style="position:absolute;left:var(--ex);top:112px;max-width:780px">
+    <h1 class="hd hl" style="font-size:clamp(30px,3.3vw,48px);color:#fff">A Pitchy monta processos com<br>peças que <span class="serif">já existem</span></h1>
+    <p class="hs" style="margin:18px 0 0;max-width:430px;font-size:clamp(16px,1.35vw,19px);font-weight:300;line-height:1.45;color:rgba(255,255,255,.9)">Um processo novo começa com uma conversa sobre o que o cliente quer.</p>
+  </div>
+  </div>
+</section>
+
+<section id="ia" style="position:relative;z-index:1;background:#0B1330;color:#fff;padding:120px 0 120px">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:30px 60px;align-items:flex-start">
+      <div class="rv" style="flex:1 1 220px;padding-top:8px;color:#fff"><div style="display:flex;align-items:center;gap:10px;font-size:15px"><svg width="14" height="16" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#fff"></path></svg>Operação</div></div>
+      <div class="px" style="--s:-18px;flex:2 1 520px;min-width:0"><h2 class="hd rv" style="font-size:clamp(30px,3.6vw,52px);max-width:600px">A IA resolveu produtividade. Ainda não redesenhou a <span class="serif">operação.</span></h2></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:50px 60px;margin-top:80px">
+      <div style="flex:1 1 360px;min-width:0"><div class="rv"><div style="font-size:15px;color:#9AA3B8;margin-bottom:18px">IA por cima</div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">1</span><span style="flex:1;font-size:18px;font-weight:300">O documento chega</span></div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">2</span><span style="flex:1;font-size:18px;font-weight:300">Alguém lê</span><span style="font-size:14px;color:#9AA3B8">ChatGPT</span></div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">3</span><span style="flex:1;font-size:18px;font-weight:300">Alguém confere contra a política</span><span style="font-size:14px;color:#9AA3B8">Copilot</span></div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">4</span><span style="flex:1;font-size:18px;font-weight:300">Alguém decide</span><span style="font-size:14px;color:#9AA3B8">Claude</span></div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">5</span><span style="flex:1;font-size:18px;font-weight:300">Alguém registra e avisa o time</span><span style="font-size:14px;color:#9AA3B8">Zapier</span></div><div style="border-top:1px solid rgba(255,255,255,.14)"></div></div></div>
+      <div style="flex:1 1 360px;min-width:0"><div class="rv"><div style="font-size:15px;color:#9AA3B8;margin-bottom:18px">Redesenhado</div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">1</span><span style="flex:1;font-size:18px;font-weight:300">O sistema lê, cruza e aplica o critério</span><span style="font-size:14px;color:#9AA3B8">automática</span></div><div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)"><span style="flex:0 0 24px;font-size:14px;color:#8B95B0">2</span><span style="flex:1;font-size:18px;font-weight:300">A pessoa julga as exceções e decide</span><span style="font-size:14px;color:#9AA3B8">humana</span></div><div style="border-top:1px solid rgba(255,255,255,.14)"></div><div style="margin-top:30px"><span class="chip">Resultado auditável</span></div></div></div>
+    </div>
+  </div>
+</section><section id="gargalo" style="position:relative;z-index:1;background:#fff;min-height:980px;display:flex;overflow:clip">
+  <div class="gimg" style="position:absolute;inset:0">
+    <img class="gz" src="archive.webp" alt="Arquivo com estantes e um feixe de luz (imagem provisória)" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.6)">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.55),rgba(5,7,13,.35) 50%,rgba(5,7,13,.75))"></div>
+  </div>
+  <div class="wrap gtxt" style="width:100%;padding-top:130px;padding-bottom:80px;display:flex;flex-direction:column;justify-content:space-between;gap:80px">
+    <div style="display:flex;flex-wrap:wrap;gap:30px 60px;align-items:flex-start">
+      <div style="flex:1 1 220px;padding-top:8px"><div style="display:flex;align-items:center;gap:10px;font-size:15px"><svg width="14" height="16" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="currentColor"></path></svg>O gargalo</div></div>
+      <div style="flex:2 1 520px;min-width:0"><h2 class="hd" style="font-size:clamp(30px,3.6vw,52px);max-width:600px">O conhecimento existe. A capacidade de executá-lo em escala, <span class="serif">não.</span></h2></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px"><div style="border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);padding-top:18px"><div style="font-size:14px;opacity:.7;margin-bottom:22px">01</div><h3 style="margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);font-weight:200;letter-spacing:-.03em;line-height:1.15">O especialista vira gargalo.</h3><p style="margin:0;font-size:16px;line-height:1.5;opacity:.8;max-width:300px">Quando ele não está, o processo desacelera.</p></div><div style="border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);padding-top:18px"><div style="font-size:14px;opacity:.7;margin-bottom:22px">02</div><h3 style="margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);font-weight:200;letter-spacing:-.03em;line-height:1.15">O critério varia.</h3><p style="margin:0;font-size:16px;line-height:1.5;opacity:.8;max-width:300px">Duas pessoas avaliam a mesma situação de formas diferentes.</p></div><div style="border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);padding-top:18px"><div style="font-size:14px;opacity:.7;margin-bottom:22px">03</div><h3 style="margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);font-weight:200;letter-spacing:-.03em;line-height:1.15">A pessoa sai, o conhecimento sai junto.</h3><p style="margin:0;font-size:16px;line-height:1.5;opacity:.8;max-width:300px">Anos de julgamento não deveriam sair com ela.</p></div></div>
+  </div>
+</section>
+
+
+
+<section id="acao" style="position:relative;z-index:1;padding:130px 0 120px;background:#F6F6F3">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:30px 60px;align-items:flex-start">
+      <div class="rv" style="flex:1 1 220px;padding-top:8px"><div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#0E1117"><svg width="14" height="16" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#0E1117"></path></svg>Pitchy em ação</div></div>
+      <div style="flex:2 1 520px;min-width:0"><h2 class="hd rv" style="font-size:clamp(30px,3.6vw,52px);max-width:560px">Isso não é demo. Já está no ar.</h2></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:70px;align-items:stretch">
+      <div class="px" style="--s:10px;flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px"><div class="img rv" style="height:304px"><img class="zoom" src="planta.webp" alt="Planta industrial (imagem provisória)"><a class="chip" href="https://pitchy.me/em-acao/" style="position:absolute;left:14px;bottom:14px">Operação contínua <span aria-hidden="true">↗</span></a></div><div class="img rv" style="height:304px"><img class="zoom" src="contrato.webp" alt="Contratos sobre uma mesa (imagem provisória)"><a class="chip" href="https://pitchy.me/em-acao/" style="position:absolute;left:14px;bottom:14px">Contratos <span aria-hidden="true">↗</span></a></div></div>
+      <div class="img rv" style="flex:2 1 560px;min-width:0;min-height:620px">
+        <img class="zoom" src="ita.webp" alt="Provas impressas sobre uma mesa (imagem provisória)">
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,22,.5),rgba(6,10,22,0) 40%,rgba(6,10,22,.35))"></div>
+        <div style="position:absolute;left:24px;top:22px;right:24px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;color:#fff">
+          <h3 style="margin:0;font-size:clamp(22px,2.2vw,30px);font-weight:200;letter-spacing:-.03em;line-height:1.12;max-width:300px">31 anos de ITA, conferidos alternativa por alternativa.</h3>
+          <p style="margin:0;font-size:15px;line-height:1.45;max-width:230px;color:#E6E9F2">Aluno pergunta no WhatsApp. Resposta vem com fonte.</p>
+        </div>
+        <a class="chip" href="https://pitchy.me/em-acao/" style="position:absolute;right:16px;bottom:16px">Como fizemos isso <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona" style="position:relative;z-index:2;background:#F6F6F3;padding:120px 0 130px">
+  <div class="wrap">
+    <div class="ck" style="display:flex;flex-wrap:wrap;gap:40px 60px;align-items:flex-start">
+      <div style="flex:1 1 360px;min-width:0">
+        <div class="rv" style="margin-bottom:24px"><div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#0E1117"><svg width="14" height="16" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#0E1117"></path></svg>Como funciona</div></div>
+        <div style="position:relative;height:920px">
+          <div class="winc" style="position:absolute;inset:0"><img src="luz.webp" alt="Rastros de luz em uma rua (imagem provisória)" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+        </div>
+      </div>
+      <div style="flex:2 1 460px;min-width:0;padding-top:40px">
+        <h2 class="hd stpc" style="--a:6%;--b:16%;font-size:clamp(30px,3.6vw,52px);max-width:560px">Quatro movimentos, <span class="serif">nenhuma mágica.</span></h2>
+        <div style="margin-top:80px"><div class="row2 stpc" style="--a:18%;--b:28%"><span style="flex:0 0 36px;font-size:14px;color:#6B7280">01</span><h3 style="flex:1 1 200px;margin:0;font-size:clamp(26px,2.6vw,38px);font-weight:200;letter-spacing:-.03em">Mapear</h3><div style="flex:1 1 240px;max-width:340px"><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280">Junta o que está espalhado.</p><a class="pl" href="https://pitchy.me/">Ontologias <span aria-hidden="true">↗</span></a></div></div><div class="row2 stpc" style="--a:29%;--b:39%"><span style="flex:0 0 36px;font-size:14px;color:#6B7280">02</span><h3 style="flex:1 1 200px;margin:0;font-size:clamp(26px,2.6vw,38px);font-weight:200;letter-spacing:-.03em">Orquestrar</h3><div style="flex:1 1 240px;max-width:340px"><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280">O critério vira checklist que roda.</p><a class="pl" href="https://pitchy.me/">Playbooks <span aria-hidden="true">↗</span></a></div></div><div class="row2 stpc" style="--a:40%;--b:50%"><span style="flex:0 0 36px;font-size:14px;color:#6B7280">03</span><h3 style="flex:1 1 200px;margin:0;font-size:clamp(26px,2.6vw,38px);font-weight:200;letter-spacing:-.03em">Executar</h3><div style="flex:1 1 240px;max-width:340px"><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280">Por regra ou por julgamento.</p><a class="pl" href="https://pitchy.me/">Agents e Automações <span aria-hidden="true">↗</span></a></div></div><div class="row2 stpc" style="--a:51%;--b:61%"><span style="flex:0 0 36px;font-size:14px;color:#6B7280">04</span><h3 style="flex:1 1 200px;margin:0;font-size:clamp(26px,2.6vw,38px);font-weight:200;letter-spacing:-.03em">Aprender</h3><div style="flex:1 1 240px;max-width:340px"><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280">A operação aponta o que falta.</p><a class="pl" href="https://pitchy.me/">Support e Insights <span aria-hidden="true">↗</span></a></div></div><div style="border-top:1px solid rgba(14,17,23,.16)"></div></div>
+        <div class="stpc" style="--a:62%;--b:72%;margin-top:44px"><div style="font-size:14px;color:#6B7280;margin-bottom:14px">O caminho de volta</div><div style="display:flex;justify-content:space-between;align-items:center;max-width:560px;font-size:clamp(17px,1.5vw,21px);font-weight:200;letter-spacing:-.02em"><span>Execução</span><span aria-hidden="true" style="color:#6B7280">→</span><span>Evidência</span><span aria-hidden="true" style="color:#6B7280">→</span><span>Insight</span><span aria-hidden="true" style="color:#6B7280">→</span><span>Playbook</span></div><svg viewBox="0 0 560 38" width="100%" height="38" preserveAspectRatio="none" aria-hidden="true" style="display:block;margin-top:8px;max-width:560px"><path d="M552 2v12q0 18-18 18H26q-18 0-18-18V8" fill="none" stroke="#0E1117" stroke-opacity=".35" stroke-width="1.2"></path><path d="M3 13l5-6 5 6" fill="none" stroke="#0E1117" stroke-opacity=".6" stroke-width="1.2"></path></svg></div><div class="stpc" style="--a:74%;--b:84%;margin-top:40px"><a class="btn" href="https://pitchy.me/">Ver por dentro <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dia" style="position:relative;z-index:1;padding:130px 0 120px;background:#F6F6F3">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:30px 60px;align-items:flex-start">
+      <div class="rv" style="flex:1 1 220px;padding-top:8px"><div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#0E1117"><svg width="14" height="16" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#0E1117"></path></svg>O seu dia</div></div>
+      <div style="flex:2 1 520px;min-width:0"><h2 class="hd rv" style="font-size:clamp(30px,3.6vw,52px);max-width:560px">Comece pelo processo que hoje <span class="serif">depende de gente.</span></h2></div>
+    </div>
+    <div class="dk" style="display:flex;flex-wrap:wrap;gap:50px 60px;margin-top:70px;align-items:flex-start">
+      <div class="img open2" style="flex:1 1 320px;min-width:0;height:560px"><img class="zoom" src="time.webp" alt="Equipe diante de um quadro de processos (imagem provisória)"></div>
+      <div style="flex:2 1 520px;min-width:0"><div class="stpd" style="--a:14%;--b:24%;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:1px solid rgba(14,17,23,.16)"><span style="flex:1 1 240px;font-size:clamp(20px,1.9vw,26px);font-weight:200;letter-spacing:-.02em">Atendimento 100% humano</span><span style="flex:0 1 220px;font-size:15px;color:#6B7280">Support</span></div><div class="stpd" style="--a:22%;--b:32%;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:1px solid rgba(14,17,23,.16)"><span style="flex:1 1 240px;font-size:clamp(20px,1.9vw,26px);font-weight:200;letter-spacing:-.02em">Chatbot de respostas genéricas</span><span style="flex:0 1 220px;font-size:15px;color:#6B7280">Playbooks + Ontologias</span></div><div class="stpd" style="--a:30%;--b:40%;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:1px solid rgba(14,17,23,.16)"><span style="flex:1 1 240px;font-size:clamp(20px,1.9vw,26px);font-weight:200;letter-spacing:-.02em">Conversas sem padrão visível</span><span style="flex:0 1 220px;font-size:15px;color:#6B7280">Insights de conversas</span></div><div class="stpd" style="--a:38%;--b:48%;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:1px solid rgba(14,17,23,.16)"><span style="flex:1 1 240px;font-size:clamp(20px,1.9vw,26px);font-weight:200;letter-spacing:-.02em">Revisão manual, documento por documento</span><span style="flex:0 1 220px;font-size:15px;color:#6B7280">Checklists + Avaliações</span></div><div class="stpd" style="--a:46%;--b:56%;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:1px solid rgba(14,17,23,.16)"><span style="flex:1 1 240px;font-size:clamp(20px,1.9vw,26px);font-weight:200;letter-spacing:-.02em">Rotinas que dependem de alguém lembrar</span><span style="flex:0 1 220px;font-size:15px;color:#6B7280">Agents + Automações</span></div><div style="border-top:1px solid rgba(14,17,23,.16)"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="prova" style="position:relative;z-index:1;padding:20px 0 130px;background:#F6F6F3">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:30px 60px;align-items:flex-start">
+      <div class="rv" style="flex:1 1 220px;padding-top:8px"><div style="display:flex;align-items:center;gap:10px;font-size:15px;color:#0E1117"><svg width="14" height="16" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#0E1117"></path></svg>A prova</div></div>
+      <div style="flex:2 1 520px;min-width:0"><h2 class="hd rv" style="font-size:clamp(30px,3.6vw,52px);max-width:560px">Tudo devolve algo que você pode <span class="serif">conferir.</span></h2></div>
+    </div>
+    </div>
+<div class="img open" style="margin-top:70px;height:clamp(520px,56vw,810px);--ex:calc(max(0px,(100% - 1296px)/2) + clamp(20px,4vw,56px))"><video src="caneta.mp4" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Mão escrevendo com caneta sobre um documento" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"></video><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,10,22,.62),rgba(6,10,22,.08) 60%)"></div>
+  <div style="position:absolute;left:var(--ex);top:30px;max-width:340px;color:#fff"><h3 style="margin:0;font-size:clamp(22px,2.2vw,30px);font-weight:200;letter-spacing:-.03em;line-height:1.12">Cada resposta vem com a fonte.</h3></div>
+  <div class="evc rv" style="position:absolute;right:var(--ex);bottom:34px;width:min(360px,calc(100% - 40px));padding:18px 18px 16px">
+    <div style="font-size:13px;color:#6B7280">Cláusula de reajuste por IPCA</div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:10px 0 14px"><span style="font-size:28px;font-weight:200;letter-spacing:-.03em;line-height:1">Conforme</span><span class="tg" style="align-self:auto">critério v4</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:14px;padding:9px 0;border-top:1px solid rgba(14,17,23,.14)"><span>Trecho de origem</span><span>página 4 de 18</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:14px;padding:9px 0;border-top:1px solid rgba(14,17,23,.14)"><span>Item</span><span>7 de 24</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:14px;padding:9px 0 0;border-top:1px solid rgba(14,17,23,.14)"><span>Critério congelado em</span><span>03/12/2026</span></div>
+  </div>
+  <a class="chip" href="#como-funciona" style="position:absolute;left:var(--ex);bottom:34px">Ver como funciona <span aria-hidden="true">↗</span></a>
+</div>
+<div class="wrap">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;margin-top:50px"><div class="rv" style="border-top:1px solid rgba(14,17,23,.2);padding-top:18px"><div style="font-size:14px;color:#6B7280;margin-bottom:26px">01</div><h3 style="margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);font-weight:200;letter-spacing:-.03em;line-height:1.15">Evidência em cada resposta</h3><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280;max-width:300px">Veredicto, justificativa e o trecho de origem.</p></div><div class="rv" style="border-top:1px solid rgba(14,17,23,.2);padding-top:18px"><div style="font-size:14px;color:#6B7280;margin-bottom:26px">02</div><h3 style="margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);font-weight:200;letter-spacing:-.03em;line-height:1.15">Auditoria completa</h3><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280;max-width:300px">Quem executou, quando e com qual versão do critério.</p></div><div class="rv" style="border-top:1px solid rgba(14,17,23,.2);padding-top:18px"><div style="font-size:14px;color:#6B7280;margin-bottom:26px">03</div><h3 style="margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);font-weight:200;letter-spacing:-.03em;line-height:1.15">O critério é do cliente</h3><p style="margin:0;font-size:16px;line-height:1.5;color:#6B7280;max-width:300px">A decisão continua sendo sua.</p></div></div>
+  <div class="rv" style="margin-top:56px;padding-top:22px;border-top:1px solid rgba(14,17,23,.16);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 40px;font-size:14px;color:#6B7280"><span>Custo medido por análise, etapa e documento.</span><span>Independente de modelo: OpenAI · Claude · AWS · Azure · Google · NVIDIA · Bright Data</span></div>
+  </div>
+</section>
+
+<section id="contato" style="position:relative;z-index:1;background:#0B1330;color:#fff;padding:110px 0 0;overflow:clip">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:30px 60px;align-items:flex-start">
+      <div style="flex:1 1 220px"></div>
+      <div style="flex:2 1 520px;min-width:0">
+        <h2 class="hd rv" style="font-size:clamp(30px,3.6vw,52px);max-width:560px">O critério é <span class="serif">seu.</span> A decisão também. A gente executa.</h2>
+        <p class="rv" style="margin:22px 0 0;font-size:16px;line-height:1.5;color:#DADFEA;max-width:380px">O primeiro projeto destrava um gargalo em semanas.</p><div class="rv" style="margin-top:30px"><a class="btn btn-w" href="mailto:contato@pitchy.com.br">Vamos conversar <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </div>
+  </div>
+  <div style="position:relative;background:#05070D;margin-top:110px;padding:56px 0 0;overflow:clip">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;color:#9AA3B8;font-size:14px"><div style="color:#fff"><a href="#topo" aria-label="Pitchy" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#fff"><svg width="18" height="20" viewBox="0 0 20 22" aria-hidden="true"><path d="M5 1h11l-4 9h6L6 21l2-8H2z" fill="#3D5BFF"></path></svg><span style="font-weight:600;font-size:20px;letter-spacing:-.03em">pitchy</span></a></div><div class="ft" style="display:flex;gap:56px;flex-wrap:wrap"><div><h4>Produto</h4><a href="#como-funciona">Ontologias</a><a href="#como-funciona">Playbooks</a><a href="#como-funciona">Agents e Automações</a><a href="#dia">Support e Insights</a></div><div><h4>A página</h4><a href="#gargalo">O gargalo</a><a href="#dia">O seu dia</a><a href="#prova">A prova</a><a href="#acao">Pitchy em ação</a></div></div><span>© 2026 Pitchy · investimento DOMO.VC</span></div>
+    <div style="height:clamp(110px,16vw,250px);overflow:clip;margin-top:30px"><div class="wmk"><p class="wm" aria-hidden="true" style="font-size:clamp(200px,32vw,500px);margin-left:-.5vw">pitchy</p></div></div>
+  </div>
+</section>
+</div>
+
+
+<script>class DCLogic{constructor(p){this.props=p}}
+
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {};
+    this.p = 0; this.scrub = false; this.raf = 0; this.tgt = 0;
+  }
+  componentDidMount() {
+    this.onScroll = () => {
+      const sec = document.querySelector('#topo');
+      if (!sec) return;
+      const r = sec.getBoundingClientRect();
+      this.p = Math.max(0, Math.min(1, -r.top / (r.height * 0.9)));
+      this.apply();
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+    window.addEventListener('resize', this.onScroll);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll, true);
+    window.removeEventListener('resize', this.onScroll);
+    if (this.raf) cancelAnimationFrame(this.raf);
+  }
+  apply() {
+    const p = this.p;
+    document.querySelectorAll('#topo .fo').forEach((e) => { e.style.opacity = String(Math.max(0, 1 - p * 3.2)); });
+    const v = document.querySelector('#topo video');
+    if (!v || !isFinite(v.duration) || !v.duration) return;
+    if (p > 0.001) {
+      if (!this.scrub) { this.scrub = true; v.pause(); }
+      this.tgt = v.duration * (1 - p);
+    } else if (this.scrub) {
+      this.scrub = false;
+      this.tgt = Math.max(0, v.duration - 0.05);
+    } else {
+      return;
+    }
+    this.seek(v);
+  }
+  seek(v) {
+    if (this.raf) return;
+    const tick = () => {
+      this.raf = 0;
+      if (v.seeking) { this.raf = requestAnimationFrame(tick); return; }
+      if (Math.abs(v.currentTime - this.tgt) > 0.01) v.currentTime = this.tgt;
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  renderVals() {
+    return {};
+  }
+}
+
+
+window.__c=new Component({});window.__c.componentDidMount();</script><script>(function(){var v=document.querySelector('#topo video');if(!v)return;var n=+v.dataset.parts;var ps=[];for(var i=0;i<n;i++)ps.push(fetch('robos.part'+i).then(function(r){return r.arrayBuffer()}));Promise.all(ps).then(function(b){v.src=URL.createObjectURL(new Blob(b,{type:'video/mp4'}));v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});})();</script></body>
+</html>
